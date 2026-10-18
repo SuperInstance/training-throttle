@@ -1,12 +1,22 @@
 {
   "name": "training-throttle",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "System-aware training throttle with 4 load levels",
   "main": "js/index.js",
-  "keywords": ["training", "throttle", "gpu", "ml", "load-balancing"],
+  "keywords": [
+    "training",
+    "throttle",
+    "gpu",
+    "ml",
+    "load-balancing"
+  ],
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/SuperInstance/training-throttle.git"
+    "url": "git+https://github.com/SuperInstance/training-throttle.git"
+  },
+  "homepage": "https://github.com/SuperInstance/training-throttle#readme",
+  "bugs": {
+    "url": "https://github.com/SuperInstance/training-throttle/issues"
   }
 }
